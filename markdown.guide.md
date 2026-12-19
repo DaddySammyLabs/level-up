@@ -4,9 +4,6 @@
 
 Вот основные возможности:
 
-<!-- <box border radius="lg" gap={3} padding={3}> -->
-  <!-- <box gap={1}> -->
-
     **Заголовки (Headings)**
 
     # Heading 1
@@ -16,9 +13,6 @@
     ### Heading 3
     <text color="secondary" size="xs">Используются для структурирования документа.</text>
 
-  <!-- </box>
-  <divider color="subtle"/>
-  <box gap={1}> -->
 
     **Форматирование текста**
 
@@ -30,9 +24,7 @@
 
     `inline code`
 
-  <!-- </box>
-  <divider color="subtle"/>
-  <box gap={1}> -->
+
 
     **Списки**
 
@@ -44,10 +36,7 @@
     2. Configure project
     3. Start development
 
-<!--
-  </box>
-  <divider color="subtle"/>
-  <box gap={1}> -->
+
 
     **Блоки кода**
 
@@ -61,9 +50,7 @@
     console.log(name);
     ```
 
-  <!-- </box>
-  <divider color="subtle"/>
-  <box gap={1}> -->
+
 
     **Чек-листы**
 
@@ -72,9 +59,7 @@
     - [ ] Configure database
     - [ ] Deploy project
 
-  <!-- </box>
-  <divider color="subtle"/>
-  <box gap={1}> -->
+
 
     **Ссылки и изображения**
 
@@ -84,9 +69,6 @@
     ![Description](image.png)
     ```
 
-  <!-- </box>
-  <divider color="subtle"/>
-  <box gap={1}> -->
 
     **Цитаты и таблицы**
 
@@ -97,9 +79,6 @@
     | React | UI |
     | Axios | HTTP requests |
     | Zod | Validation |
-
-  <!-- </box> -->
-<!-- </box> -->
 
 ## 3. Можно ли использовать `guide.project-name.md`?
 
