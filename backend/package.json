@@ -1,0 +1,14 @@
+{
+  "name": "level-up-backend",
+  "version": "1.0.0",
+  "description": "Full-stack learning project",
+  "license": "ISC",
+  "author": "Daddy Sammy",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "node index.js"
+  }
+}
