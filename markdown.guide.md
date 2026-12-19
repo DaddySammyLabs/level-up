@@ -4,8 +4,9 @@
 
 Вот основные возможности:
 
-<box border radius="lg" gap={3} padding={3}>
-  <box gap={1}>
+<!-- <box border radius="lg" gap={3} padding={3}> -->
+  <!-- <box gap={1}> -->
+
     **Заголовки (Headings)**
 
     # Heading 1
@@ -15,9 +16,10 @@
     ### Heading 3
     <text color="secondary" size="xs">Используются для структурирования документа.</text>
 
-  </box>
+  <!-- </box>
   <divider color="subtle"/>
-  <box gap={1}>
+  <box gap={1}> -->
+
     **Форматирование текста**
 
     **Bold text**
@@ -28,9 +30,10 @@
 
     `inline code`
 
-  </box>
+  <!-- </box>
   <divider color="subtle"/>
-  <box gap={1}>
+  <box gap={1}> -->
+
     **Списки**
 
     - React
@@ -41,9 +44,11 @@
     2. Configure project
     3. Start development
 
+<!--
   </box>
   <divider color="subtle"/>
-  <box gap={1}>
+  <box gap={1}> -->
+
     **Блоки кода**
 
     ```bash
@@ -56,9 +61,10 @@
     console.log(name);
     ```
 
-  </box>
+  <!-- </box>
   <divider color="subtle"/>
-  <box gap={1}>
+  <box gap={1}> -->
+
     **Чек-листы**
 
     - [x] Install dependencies
@@ -66,9 +72,10 @@
     - [ ] Configure database
     - [ ] Deploy project
 
-  </box>
+  <!-- </box>
   <divider color="subtle"/>
-  <box gap={1}>
+  <box gap={1}> -->
+
     **Ссылки и изображения**
 
     ```md
@@ -77,9 +84,10 @@
     ![Description](image.png)
     ```
 
-  </box>
+  <!-- </box>
   <divider color="subtle"/>
-  <box gap={1}>
+  <box gap={1}> -->
+
     **Цитаты и таблицы**
 
     > Important: Check your environment variables.
@@ -90,8 +98,8 @@
     | Axios | HTTP requests |
     | Zod | Validation |
 
-  </box>
-</box>
+  <!-- </box> -->
+<!-- </box> -->
 
 ## 3. Можно ли использовать `guide.project-name.md`?
 
