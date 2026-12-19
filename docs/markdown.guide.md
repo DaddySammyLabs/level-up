@@ -95,6 +95,7 @@ console.log(name);
 | React   | UI            |
 | Axios   | HTTP requests |
 | Zod     | Validation    |
+| author  | Daddy         |
 
 </box>
 </box>
@@ -133,7 +134,7 @@ my-next-project/
 
 Вот основные возможности:
 
-\*\*Заголовки (Headings)
+**Заголовки (Headings)**
 
 # Heading 1
 
