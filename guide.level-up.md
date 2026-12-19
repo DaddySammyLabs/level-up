@@ -1,6 +1,0 @@
-## backend:
-
-```
-npm install nodemon
-
-```
