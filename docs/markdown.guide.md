@@ -3,92 +3,93 @@
 Вот основные возможности:
 
 <box border radius="lg" gap={3} padding={3}>
-  <box gap={1}>
-    **Заголовки (Headings)**
+<box gap={1}>
+**Заголовки (Headings)**
 
-    # Heading 1
+# Heading 1
 
-    ## Heading 2
+## Heading 2
 
-    ### Heading 3
-    <text color="secondary" size="xs">Используются для структурирования документа.</text>
+### Heading 3
 
-  </box>
-  <divider color="subtle"/>
-  <box gap={1}>
-    **Форматирование текста**
+<text color="secondary" size="xs">Используются для структурирования документа.</text>
 
-    **Bold text**
+</box>
+<divider color="subtle"/>
+<box gap={1}>
+**Форматирование текста**
 
-    *Italic text*
+**Bold text**
 
-    ~~Strikethrough~~
+_Italic text_
 
-    `inline code`
+~~Strikethrough~~
 
-  </box>
-  <divider color="subtle"/>
-  <box gap={1}>
-    **Списки**
+`inline code`
 
-    - React
-    - Next.js
-    - Node.js
+</box>
+<divider color="subtle"/>
+<box gap={1}>
+**Списки**
 
-    1. Install dependencies
-    2. Configure project
-    3. Start development
+- React
+- Next.js
+- Node.js
 
-  </box>
-  <divider color="subtle"/>
-  <box gap={1}>
-    **Блоки кода**
+1. Install dependencies
+2. Configure project
+3. Start development
 
-    ```bash
-    npm install
-    npm run dev
-    ```
+</box>
+<divider color="subtle"/>
+<box gap={1}>
+**Блоки кода**
 
-    ```javascript
-    const name = "React";
-    console.log(name);
-    ```
+```bash
+npm install
+npm run dev
+```
 
-  </box>
-  <divider color="subtle"/>
-  <box gap={1}>
-    **Чек-листы**
+```javascript
+const name = "React";
+console.log(name);
+```
 
-    - [x] Install dependencies
-    - [x] Configure ESLint
-    - [ ] Configure database
-    - [ ] Deploy project
+</box>
+<divider color="subtle"/>
+<box gap={1}>
+**Чек-листы**
 
-  </box>
-  <divider color="subtle"/>
-  <box gap={1}>
-    **Ссылки и изображения**
+- [x] Install dependencies
+- [x] Configure ESLint
+- [ ] Configure database
+- [ ] Deploy project
 
-    ```md
-    [React Documentation](https://react.dev)
+</box>
+<divider color="subtle"/>
+<box gap={1}>
+**Ссылки и изображения**
 
-    ![Description](image.png)
-    ```
+```md
+[React Documentation](https://react.dev)
 
-  </box>
-  <divider color="subtle"/>
-  <box gap={1}>
-    **Цитаты и таблицы**
+![Description](image.png)
+```
 
-    > Important: Check your environment variables.
+</box>
+<divider color="subtle"/>
+<box gap={1}>
+**Цитаты и таблицы**
 
-    | Package | Purpose |
-    |---|---|
-    | React | UI |
-    | Axios | HTTP requests |
-    | Zod | Validation |
+> Important: Check your environment variables.
 
-  </box>
+| Package | Purpose       |
+| ------- | ------------- |
+| React   | UI            |
+| Axios   | HTTP requests |
+| Zod     | Validation    |
+
+</box>
 </box>
 
 ## 3. Можно ли использовать `guide.project-name.md`?
@@ -125,15 +126,15 @@ my-next-project/
 
 Вот основные возможности:
 
-    **Заголовки (Headings)**
+\*\*Заголовки (Headings)
 
-    # Heading 1
+# Heading 1
 
-    ## Heading 2
+## Heading 2
 
-    ### Heading 3
-    <text color="secondary" size="xs">Используются для структурирования документа.</text>
+### Heading 3
 
+<text color="secondary" size="xs">Используются для структурирования документа.</text>
 
     **Форматирование текста**
 
