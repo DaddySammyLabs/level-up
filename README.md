@@ -188,4 +188,23 @@ Build the project for production:
 
 ## Expanding the ESLint configuration
 
-В редакторе VS Code Markdown будет отображаться с заголовками, форматированием и подсветкой кода.
+---
+
+---
+
+# Heading 1
+
+## Heading 2
+
+### Heading 3
+
+<text color="secondary" size="xs">Используются для структурирования документа.</text>
+
+**Форматирование текста**
+**Bold text**
+
+_Italic text_
+
+~~Strikethrough~~
+
+`inline code`
