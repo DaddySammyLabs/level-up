@@ -4,6 +4,7 @@
 
 <box border radius="lg" gap={3} padding={3}>
 <box gap={1}>
+
 **Заголовки (Headings)**
 
 # Heading 1
@@ -17,6 +18,7 @@
 </box>
 <divider color="subtle"/>
 <box gap={1}>
+
 **Форматирование текста**
 
 **Bold text**
@@ -30,6 +32,7 @@ _Italic text_
 </box>
 <divider color="subtle"/>
 <box gap={1}>
+
 **Списки**
 
 - React
@@ -43,6 +46,7 @@ _Italic text_
 </box>
 <divider color="subtle"/>
 <box gap={1}>
+
 **Блоки кода**
 
 ```bash
@@ -58,6 +62,7 @@ console.log(name);
 </box>
 <divider color="subtle"/>
 <box gap={1}>
+
 **Чек-листы**
 
 - [x] Install dependencies
@@ -68,6 +73,7 @@ console.log(name);
 </box>
 <divider color="subtle"/>
 <box gap={1}>
+
 **Ссылки и изображения**
 
 ```md
@@ -79,6 +85,7 @@ console.log(name);
 </box>
 <divider color="subtle"/>
 <box gap={1}>
+
 **Цитаты и таблицы**
 
 > Important: Check your environment variables.
@@ -136,7 +143,7 @@ my-next-project/
 
 <text color="secondary" size="xs">Используются для структурирования документа.</text>
 
-    **Форматирование текста**
+**Форматирование текста**
 
     **Bold text**
 
@@ -146,9 +153,7 @@ my-next-project/
 
     `inline code`
 
-
-
-    **Списки**
+**Списки**
 
     - React
     - Next.js
@@ -158,9 +163,7 @@ my-next-project/
     2. Configure project
     3. Start development
 
-
-
-    **Блоки кода**
+**Блоки кода**
 
     ```bash
     npm install
@@ -172,18 +175,14 @@ my-next-project/
     console.log(name);
     ```
 
-
-
-    **Чек-листы**
+**Чек-листы**
 
     - [x] Install dependencies
     - [x] Configure ESLint
     - [ ] Configure database
     - [ ] Deploy project
 
-
-
-    **Ссылки и изображения**
+**Ссылки и изображения**
 
     ```md
     [React Documentation](https://react.dev)
@@ -191,8 +190,7 @@ my-next-project/
     ![Description](image.png)
     ```
 
-
-    **Цитаты и таблицы**
+**Цитаты и таблицы**
 
     > Important: Check your environment variables.
 
