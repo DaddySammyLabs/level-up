@@ -67,6 +67,21 @@ The mobile version was created to practice building a consistent user experience
 ## 🧠 Architecture
 
 ```
+
+level-up/       ← Git repository
+│
+├── frontend/
+│
+├── backend/
+│   ├── index.js
+│   ├── package.json
+│   └── package-lock.json
+│
+├── .gitignore
+└── README.md
+
+
+
 src/
 ├── components/
 │   ├── Navigation/
@@ -127,20 +142,7 @@ src/
 ├── main.jsx
 └── index.css
 
-Hero - invitation-block
 
-src/
-├── components/
-│   ├── Hero/
-│   │   ├── Hero.jsx
-│   │   └── Hero.module.css
-│   │
-│   └── Navigation/
-│       ├── Navigation.jsx
-│       └── Navigation.module.css
-│
-└── hooks/
-    └── useNavigation.js
 
 ```
 

@@ -3,12 +3,15 @@
   "version": "1.0.0",
   "description": "Full-stack learning project",
   "license": "ISC",
-  "author": "Daddy Sammy",
-  "type": "commonjs",
+  "author": "Yusuf Karim",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node index.js",
     "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
   }
 }
